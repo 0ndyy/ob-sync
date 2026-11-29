@@ -28,24 +28,29 @@ Made as a replacement for paid Obsidian Sync and for the old "Google Drive Sync"
 
 ## Repo layout
 
-This repo is named `<username>.github.io`, so it does two jobs:
+Two GitHub repos are involved:
 
 ```
-<username>.github.io/
-├── index.html        <- home page   \
-├── privacy.html      <- privacy policy  > shown to Google when publishing the OAuth app
-├── terms.html        <- terms of service /
-├── google….html      <- Search Console verification file (name is given by Google)
-├── README.md         <- this file
-├── .gitignore        <- must contain: data.json  and  .obsidian/
+ob-sync/                  -> published at https://0ndyy.github.io/ob-sync/
+├── index.html            <- home page
+├── privacy.html          <- privacy policy
+├── terms.html            <- terms of service
+├── README.md             <- this file
+├── .gitignore            <- must contain: data.json  and  .obsidian/
 └── plugin/
     ├── main.js
     ├── manifest.json
     └── styles.css
+
+0ndyy.github.io/          -> personal site at https://0ndyy.github.io/
+└── google….html          <- Search Console verification file (name is given by Google)
 ```
 
 The three HTML pages exist only because Google wants a home page, privacy policy and terms link for an app in
 "production" mode (see [Google setup](#one-time-google-setup)). The plugin itself is the three files in `plugin/`.
+
+The verification file lives in the personal-site repo because Google needs it at the root of
+`https://0ndyy.github.io/`. A property for that root covers every project site below it, including `/ob-sync/`.
 
 ---
 
@@ -109,12 +114,18 @@ external app in production, a **home page, privacy policy and terms link** on a 
 domain listed under **Authorized domains**. That is what the three HTML pages are for.
 
 Steps:
-1. Enable GitHub Pages on this repo (it is a user site: `https://<username>.github.io/`).
-2. [Search Console](https://search.google.com/search-console) → add a **URL prefix** property
-   `https://<username>.github.io/` → verify with the **HTML file** method (upload the file Google gives you to the repo root).
-3. Google Cloud → **Branding**: home page `https://<username>.github.io/`, privacy policy `…/privacy.html`,
-   terms `…/terms.html`, **Authorized domains** → `<username>.github.io`. Fill in support and developer emails.
-4. **Audience** → **Publish app**.
+1. GitHub Pages is enabled on the `ob-sync` repo, so the pages are at `https://0ndyy.github.io/ob-sync/`,
+   `https://0ndyy.github.io/ob-sync/privacy.html` and `https://0ndyy.github.io/ob-sync/terms.html`.
+2. [Search Console](https://search.google.com/search-console), signed in with the Google account that owns the Cloud project
+   → Add property → **URL prefix** → `https://0ndyy.github.io/` (with `https` and the trailing slash) → verification method
+   **HTML file** → download the file → upload it, unchanged, to the **root of the `0ndyy.github.io` repo** → check that
+   `https://0ndyy.github.io/<that file>.html` opens → press **Verify**. Keep the file there permanently.
+   (Fallback if Google doesn't accept this: a property `https://0ndyy.github.io/ob-sync/` with the file in the root of the
+   `ob-sync` repo, or the "HTML tag" method with a `<meta>` line in `index.html`.)
+3. Google Cloud → **Branding**: home page `https://0ndyy.github.io/ob-sync/`, privacy policy
+   `https://0ndyy.github.io/ob-sync/privacy.html`, terms `https://0ndyy.github.io/ob-sync/terms.html`,
+   **Authorized domains** → `0ndyy.github.io`. Fill in support and developer emails.
+4. **Audience** → **Publish app**. (Try this before step 2; if Google doesn't complain about the domain, step 2 may not be needed.)
 5. Afterwards press **Connect** once more in the plugin to get a fresh token.
 
 **Status / notes (fill in):**
