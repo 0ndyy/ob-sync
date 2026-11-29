@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive Vault Sync</title>
+<meta name="description" content="Drive Vault Sync is a plugin for Obsidian that syncs a notes vault with the user's own Google Drive.">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1d1d1f; --muted:#5f6368; --link:#1a56db; --line:#e2e2e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16161a; --fg:#ececf0; --muted:#a0a0aa; --link:#8ab4ff; --line:#33333a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem 4rem; }
+  h1 { font-size:1.9rem; margin:0 0 .25rem; }
+  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
+  p.lead { color:var(--muted); margin-top:0; }
+  a { color:var(--link); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+  footer a { margin-right:1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Drive Vault Sync</h1>
+  <p class="lead">A plugin for <a href="https://obsidian.md">Obsidian</a> that keeps a notes vault in sync between devices through the user's own Google Drive.</p>
+
+  <h2>What it does</h2>
+  <p>Drive Vault Sync copies the notes in an Obsidian vault to a folder in the user's Google Drive and copies changes back to the user's other devices (desktop and phone). When the same note was changed on two devices, the plugin asks the user which version to keep.</p>
+
+  <h2>How it uses Google Drive</h2>
+  <p>The plugin asks for a single permission, <code>drive.file</code>. With it, the plugin can only see and change files and folders that the plugin itself created in the user's Drive. It cannot see any other file in the user's Drive.</p>
+  <p>Sign-in uses Google's standard OAuth device flow. The resulting login token is stored only on the user's own device, inside the plugin's local settings. The plugin has no server: notes travel directly between the user's device and Google Drive, and nothing is sent to the developer or to any third party.</p>
+
+  <h2>Who it is for</h2>
+  <p>The plugin is a small personal project, built for the developer's own use and shared as-is. It is not a commercial product.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests about data: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Drive Vault Sync</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1d1d1f; --muted:#5f6368; --link:#1a56db; --line:#e2e2e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16161a; --fg:#ececf0; --muted:#a0a0aa; --link:#8ab4ff; --line:#33333a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem 4rem; }
+  h1 { font-size:1.9rem; margin:0 0 .25rem; }
+  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
+  p.meta { color:var(--muted); margin-top:0; }
+  a { color:var(--link); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+  footer a { margin-right:1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Drive Vault Sync · Last updated: 29 November 2026</p>
+
+  <p>Drive Vault Sync (“the app”) is an Obsidian plugin that syncs a notes vault with the user's own Google Drive. This policy explains what data the app accesses, how it is used and stored, and with whom it is shared. The operator of the app is YOUR_NAME (“the developer”).</p>
+
+  <h2>Data the app accesses</h2>
+  <p>When the user signs in with Google, the app requests the permission <code>https://www.googleapis.com/auth/drive.file</code>. This permission lets the app access only the files and folders that the app itself created in the user's Google Drive. The app does not access any other file in the user's Drive, and it does not access the user's name, email address, contacts or any other Google account data.</p>
+  <p>The files the app reads and writes are the notes and attachments of the vault that the user chooses to sync.</p>
+
+  <h2>How the data is used</h2>
+  <p>The app uses this access for one purpose only: uploading, downloading, updating and deleting the user's vault files in the user's own Drive so that the vault stays identical on the user's devices. It does not use the data for advertising, analytics, profiling or any other purpose.</p>
+
+  <h2>How the data is stored</h2>
+  <p>The app has no server and the developer operates no backend. Vault files are transferred directly between the user's device and Google Drive over HTTPS. The Google login token (a refresh token) and the app's sync records are stored only on the user's own device, in the plugin's local data file. Notes are never stored by the developer.</p>
+
+  <h2>Sharing of data</h2>
+  <p>The developer does not receive, collect, sell, rent or share any user data, and the app does not send data to any third party other than Google, whose servers hold the user's Drive. The app contains no analytics, tracking or advertising code.</p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Drive Vault Sync's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>The user stays in control of all data. The user can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, delete the synced folder and files in Google Drive, and delete the app's local data by disconnecting or uninstalling the plugin in Obsidian. Because the developer holds no user data, there is nothing for the developer to delete on the user's behalf.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and the developer collects no personal information from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published on this page with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+
+  <footer>
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>

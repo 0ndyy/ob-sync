@@ -1,0 +1,71 @@
+.dvs-code {
+  font-family: var(--font-monospace);
+  font-size: 2em;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-align: center;
+  padding: 12px;
+  margin: 8px 0 12px;
+  background: var(--background-secondary);
+  border-radius: 8px;
+  user-select: all;
+}
+
+.dvs-row,
+.dvs-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.dvs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.dvs-col {
+  min-width: 0;
+}
+
+.dvs-col h4 {
+  margin: 0 0 4px;
+}
+
+.dvs-pre {
+  max-height: 240px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 12px;
+  margin: 6px 0 0;
+  padding: 8px;
+  background: var(--background-secondary);
+  border-radius: 6px;
+}
+
+.dvs-log {
+  max-height: 60vh;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 11px;
+  padding: 8px;
+  background: var(--background-secondary);
+  border-radius: 6px;
+}
+
+.dvs-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .dvs-grid {
+    grid-template-columns: 1fr;
+  }
+}
